@@ -1,0 +1,11 @@
+GET /    HTTP 200    text/html    2056 bytes
+GET /ui.js    HTTP 200    text/javascript    1283 bytes
+GET /storage.js    HTTP 200    text/javascript    724 bytes
+GET /app.js    HTTP 200    text/javascript    3601 bytes
+GET /food.png    HTTP 200    image/png    3329558 bytes
+GET /style.css    HTTP 200    text/css    2497 bytes
+GET /api.js    HTTP 200    text/javascript    696 bytes
+GET /api/recipes    HTTP 200    application/json    3568 bytes
+GET /api/recipes    HTTP 503    text/html    367 bytes
+GET /api/recipes    HTTP 200    application/json    3568 bytes
+PASS: 6 recipes before and after the retry.

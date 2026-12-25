@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Щепотка • Книга рецептов</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <header><strong>Щепотка<span>.</span></strong>
+    <button id="favorites" aria-pressed="false">♡ Избранное (0)</button>
+  </header>
+  <main>
+    <h1>Что приготовить?</h1>
+    <div class="tools">
+      <input id="search" type="search" aria-label="Поиск" placeholder="Найти блюдо или продукт">
+      <select id="sort" aria-label="Порядок рецептов">
+        <option value="default">По умолчанию</option>
+        <option value="time">Сначала быстрые</option>
+      </select>
+    </div>
+    <nav aria-label="Категории"></nav>
+    <p id="status" role="status"></p>
+    <button id="retry" hidden>Повторить запрос</button>
+    <section id="grid" aria-label="Рецепты"></section>
+  </main>
+  <dialog aria-labelledby="name">
+    <button id="close" aria-label="Закрыть">×</button>
+    <h2 id="name"></h2>
+    <label>Порции <input id="count" type="number" min="1" max="12" value="2"></label>
+    <p id="warning" role="alert"></p>
+    <ul></ul>
+    <h3>Как приготовить</h3><ol></ol>
+    <form>
+      <label for="note">Моя заметка</label>
+      <input id="note" maxlength="160" placeholder="Например, добавить корицу">
+      <button class="primary">Сохранить</button>
+      <button type="button" id="remove">Удалить заметку</button>
+      <p id="message" role="status"></p>
+      <p id="saved"></p>
+    </form>
+  </dialog>
+  <template>
+    <article>
+      <button class="open"><div class="photo" aria-hidden="true"></div><small></small><b></b></button>
+      <button class="heart" aria-label="В избранное"></button>
+    </article>
+  </template>
+</body>
+</html>
